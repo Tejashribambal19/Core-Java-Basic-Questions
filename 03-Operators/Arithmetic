@@ -1,0 +1,12 @@
+//Arithmetic
+//WAP to find the sum of 2no which are alrrady given a=10,b=20
+
+import java.util.*;
+public class Add{
+public static void main(String args[]){
+int a=10;
+int b=20;
+int sum=a+b;
+System.out.println("Sum is: "+sum);
+}
+}
