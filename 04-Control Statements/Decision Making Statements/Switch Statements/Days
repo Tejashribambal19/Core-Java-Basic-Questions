@@ -1,0 +1,30 @@
+//Switch Statements
+//WAP to input a day number of weak and print name of that day
+
+import java.util.*;
+public class Days{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+int number;
+System.out.println("Enter Day Number of Weak: ");
+number=sc.nextInt();
+switch(number)
+	{
+case 1:System.out.println("Day 1:Monday");
+	break;
+case 2:System.out.println("Day 2:Tuesday");
+	break;
+case 3:System.out.println("Day 3:Wednesday");
+	break;
+case 4:System.out.println("Day 4:Thursday");
+	break;
+case 5:System.out.println("Day 5:Friday");
+	break;
+case 6:System.out.println("Day 6:Saturday");
+	break;
+case 7:System.out.println("Day 7:Sunday");
+	break;
+default: System.out.println("Invalid Day");
+	}
+}
+}
