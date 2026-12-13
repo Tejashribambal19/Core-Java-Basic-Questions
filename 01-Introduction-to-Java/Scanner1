@@ -1,0 +1,22 @@
+//Scanner sc = new Scanner(System.in)
+//Basic Java program to accept and print Name, City and Mobile Number using Scanner.
+
+import java.util.Scanner;  // Imports Scanner class for taking user input.
+public class Scanner1 {    // Declares a class named MyDetails.
+    public static void main(String args[]) {  // Main method: starting point of execution.
+        Scanner sc = new Scanner(System.in);  // Creates Scanner object to read keyboard input.
+        String name, city;         // Declares two String variables.
+        long mobile;               // Declares one long variable.
+        System.out.println("Enter your Name:");
+        name = sc.next();        // Accepts name from user.
+        System.out.println("Enter your City:");
+        city = sc.next();        // Accepts city from user.
+        System.out.println("Enter your Mobile Number:");
+        mobile = sc.nextLong();  // Accepts mobile number from user.
+        System.out.println("\n----- My Details -----");
+        System.out.println("Name: " + name);    // Prints name.
+        System.out.println("City: " + city);    // Prints city.
+        System.out.println("Mobile No: " + mobile); // Prints mobile number.
+        sc.close();  // Closes Scanner object.
+    }
+}
