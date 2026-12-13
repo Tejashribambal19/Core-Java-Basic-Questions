@@ -1,0 +1,37 @@
+//Switch Statements
+/*WAP to input any option from below menu and place the order acc to it
+Today's Menu:
+1. Pasta
+2. Burger
+3. Pizza
+Select Menu : 1
+Your order for Pasta is placed : Rs 200 */
+
+import java.util.*;
+public class Menu{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+int menu;
+System.out.println("Today's Menu");
+System.out.println("1: Pizza");
+System.out.println("2: Pasta");
+System.out.println("3: Burger");
+System.out.println("4: Fries");
+System.out.println("5: Noodles");
+System.out.println("Enter your Menu Number: ");
+menu=sc.nextInt();
+switch(menu){
+case 1: System.out.println("Your order for Pizza is placed for Rupees 200");
+	break;
+case 2: System.out.println("Your order for Pasta is placed for Rupees 230");
+	break;
+case 3: System.out.println("Your order for Burger is placed for Rupees 180");
+	break;
+case 4: System.out.println("Your order for Fries is placed for Rupees 150");
+	break;
+case 5: System.out.println("Your order for Noodles is placed for Rupees 250");
+	break;
+default : System.out.println("Your order is not mentioned in a menu.");
+}
+}
+}
