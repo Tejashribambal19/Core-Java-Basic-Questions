@@ -1,0 +1,25 @@
+//NESTED IF
+//WAP to check student is eligible for admission or not using conditions like HSC>=60 CET>=100
+import java.util.Scanner;
+public class Admission{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+int hsc=sc.nextInt();
+int cet=sc.nextInt();
+System.out.println("HSC score" + hsc);
+System.out.println("CET Score "+cet);
+if(hsc>=60){
+	if(cet>=100){
+	System.out.println("Student is eligible for admission");//when both conditions true 
+	}
+	else{
+	System.out.println("Student is not eligible for admission because of CET");
+//when condition 2 is false
+	}
+	}
+else{
+System.out.println("Student is not eligible for admission because of HSC");
+//when condition 1 is false
+}
+}
+}
