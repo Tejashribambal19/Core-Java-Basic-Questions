@@ -1,0 +1,14 @@
+//DoWhile Loop
+//WAP to print all odd numbers from 1 to 10
+
+import java.util.*;
+public class Odd{
+public static void main(String args[]){
+int i=1;
+do{
+System.out.println(i);
+i=i+2;
+}
+while(i<=10);
+}
+}
