@@ -1,0 +1,16 @@
+//while loop
+//WAP to evaluate the following expressions using While Loop
+//2^2+4^2+6^2+8^2+----------+20^2
+
+import java.util.*;
+public class Expression{
+public static void main(String args[]){
+int sum=0;
+int i=2;
+while(i<=20){
+sum=sum+(i*i);
+i+=2;
+}
+System.out.println("Result: "+sum);
+}
+}
