@@ -1,0 +1,17 @@
+//While loop
+//WAP to i/p a number and find factorial of that number
+
+import java.util.*;
+public class Factorial{
+public static void main(String args[]){
+Scanner sc=new Scanner(System.in);
+int i=1,n,fact=1;
+System.out.println("Enter Number: ");
+n=sc.nextInt();
+while(i<=n){
+fact=fact*i;
+i++;
+}
+System.out.println("Factorial of "+n+" is "+fact);
+}
+}
