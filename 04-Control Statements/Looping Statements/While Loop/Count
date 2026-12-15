@@ -1,0 +1,19 @@
+//While Loop
+//WAP to Count the total digits in a given number.
+
+import java.util.*;
+public class Count{
+public static void main(String args[]){
+Scanner sc = new Scanner(System.in);
+
+long n;         //Number can we large here
+int count=0;	//counting can be limited
+System.out.println("Enter a number: ");
+n=sc.nextLong();  //for Long
+while(n>0){   //n should not be 0
+n=n/10;   //Divide the number by 10 in every iteration
+count++;  //counts with increament
+}
+System.out.println("Count the total digits : " + count);
+}
+}
