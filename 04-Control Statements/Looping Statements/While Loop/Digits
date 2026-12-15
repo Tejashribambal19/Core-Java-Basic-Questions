@@ -1,0 +1,21 @@
+//While Loop
+//WAP to Find the sum of digits of a given number
+
+import java.util.*;
+public class Digits{
+public static void main(String args[]){
+Scanner sc = new Scanner(System.in);
+int digit=0;
+long n;
+long sum=0;
+System.out.println("Enter any number: ");
+n=sc.nextLong();
+while(n>0)
+{
+digit = (int)(n % 10);  // Extract last digit
+sum = sum + digit;     // Add digit
+n = n / 10;   
+}
+System.out.println("sum of digits of a given number is: "+sum);
+}
+}
