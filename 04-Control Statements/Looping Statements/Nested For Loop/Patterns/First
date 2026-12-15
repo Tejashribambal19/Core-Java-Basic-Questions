@@ -1,0 +1,22 @@
+//For Loop Patterns
+//WAP to print following Structures
+/*
+*
+**
+***
+****
+*****
+*/
+import java.io.*;
+public class First{
+public static void main(String args[]){
+int r,c; //r-rows and c-column
+char s='*'; //assign * by using char star(s)
+for(r=1;r<=5;r++){
+	for(c=1;c<=r;c++){     //c<=r is important
+		System.out.print(s);
+	}
+System.out.println();
+}
+}
+}
