@@ -1,4 +1,4 @@
-//Do-While
+
 //WAP to input number and find factorial of number.
 
 import java.util.*;
