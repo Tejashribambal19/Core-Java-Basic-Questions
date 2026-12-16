@@ -1,0 +1,48 @@
+//WAP to print following Structures
+/*
+        *
+      * * *
+    * * * * *
+  * * * * * * *
+* * * * * * * * * 
+  * * * * * * *
+    * * * * *
+      * * *
+        *
+*/
+
+import java.util.*;
+
+public class Twelveth {
+    public static void main(String args[]) {
+        int r, c, s;
+
+        // Upper half
+        for(r=1; r<=5; r++) {
+
+            for(s=1; s<=(5-r); s++) {
+                System.out.print("  ");
+            }
+
+            for(c=1; c<=2*r-1; c++) {
+                System.out.print("* ");
+            }
+
+            System.out.println();
+        }
+
+        // Lower half
+        for(r=4; r>=1; r--) {
+
+            for(s=1; s<=(5-r); s++) {
+                System.out.print("  ");
+            }
+
+            for(c=1; c<=2*r-1; c++) {
+                System.out.print("* ");
+            }
+
+            System.out.println();
+        }
+    }
+}
