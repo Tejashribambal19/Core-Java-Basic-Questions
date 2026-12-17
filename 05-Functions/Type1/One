@@ -1,0 +1,17 @@
+//Functions/Methods - Define in code once and use it many times
+//type 1: Non Returning Methods/Function not returning values
+
+//WAP to print all numbers from 1 to 10 but SKIP number 3
+import java.util.*;
+public class One{
+public static void main(String args[]){
+int i=0;
+while(i<10){
+i++;
+if(i==3){
+continue;
+}
+System.out.println(i);
+}
+}
+}
