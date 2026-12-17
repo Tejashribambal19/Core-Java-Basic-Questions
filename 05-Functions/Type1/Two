@@ -1,0 +1,46 @@
+// Type 1: Method with parameters and without return type
+
+// WAP to design a method studentResult() which calculates
+// the percentage of students according to name, total marks and out of marks.
+// Print the results of any three students.
+
+import java.util.*;  // Imports all classes from the java.util package.
+
+public class Two {  // Declares a class named Two.
+
+    public static void studentResult(String name, int totalmarks, int outofmarks)
+    // Method definition with three parameters:
+    // name = Student name
+    // totalmarks = Marks obtained by student
+    // outofmarks = Maximum marks
+
+    {
+        double percentage = (totalmarks * 100.0) / outofmarks;
+        // Calculates the percentage using the percentage formula.
+        // Stores the calculated percentage in a double variable.
+
+        System.out.println("---Student Result---");
+        // Displays the heading Student Result.
+
+        System.out.println("Name of student: " + name +
+                " Total marks: " + totalmarks +
+                " Out of Marks: " + outofmarks);
+        // Displays student name, obtained marks and maximum marks.
+
+        System.out.println("Calculated Percentage: " + percentage + "%");
+        // Displays the calculated percentage.
+    }
+
+    public static void main(String args[]) {
+        // Main method: Execution of the Java program starts here.
+
+        studentResult("John", 80, 100);
+        // Calls studentResult() method for John.
+
+        studentResult("Jay", 72, 150);
+        // Calls studentResult() method for Jay.
+
+        studentResult("Jiya", 65, 100);
+        // Calls studentResult() method for Jiya.
+    }
+}
