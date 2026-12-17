@@ -1,0 +1,17 @@
+//type1
+//Design a method tempConverter() which will accept temp in Degree Calcius and Convert it into Farenheit by using this method convert the temperature of any four days
+//Formula: 1.8*(celcius+32)
+
+import java.util.*;
+public class Three{
+public static void tempConverter(String day,double celcius){
+double farenheit=1.8*(celcius+32);
+System.out.println("temp of the day: "+farenheit);
+}
+public static void main(String args[]){
+tempConverter("Monday",56);
+tempConverter("Tuesday",70.3);
+tempConverter("Wedday",62.12);
+tempConverter("Thursday",27.2);
+}
+}
