@@ -1,0 +1,17 @@
+//Type2
+//WAP to design a method volume() which will return Volume of Box
+
+import java.util.*;
+public class Two {
+    // Method definition
+public static int volume(int l, int b, int h) {
+        int v = l * b * h;  // Calculates volume of box
+        return v;  // Returns volume
+    }
+public static void main(String args[]) {
+        int z = volume(5, 6, 7);  // Method calling
+        System.out.println("Volume of Box 1: " + z);
+        // Direct method calling
+        System.out.println("Volume of Box 2: " + volume(20, 4, 2));
+    }
+}
