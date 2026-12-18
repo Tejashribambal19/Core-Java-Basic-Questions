@@ -1,0 +1,38 @@
+// OOP - Class
+// WAP to design a class Worker with data fields name, wages, wdays and methods to show worker data and payment.
+
+import java.util.*; 
+class Worker {       
+    String name;     // Worker name
+    int wages;       // Daily wages
+    int wdays;       // Number of working days
+    void showWorkerData() {
+        int data = wages * wdays;  // Calculate total payment
+        System.out.println("Data of Worker: " + data);
+    }
+    void payment() {
+        System.out.println("Worker Data");
+        System.out.println("Name: " + name);
+        System.out.println("Wages: " + wages);
+        System.out.println("Working Days: " + wdays);
+    }
+}
+public class MainEx {
+    public static void main(String args[]) {
+        // Creating first object
+        Worker w1 = new Worker();
+        w1.name = "Pooja";
+        w1.wages = 550;
+        w1.wdays = 50;
+        w1.showWorkerData();
+        w1.payment();
+
+        // Creating second object
+        Worker w2 = new Worker();
+        w2.name = "Teju";
+        w2.wages = 650;
+        w2.wdays = 45;
+        w2.showWorkerData();
+        w2.payment();
+    }
+}
