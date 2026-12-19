@@ -1,0 +1,15 @@
+//Methods Type 2 – Arguments, No Return Value
+
+
+class Type2{
+void addition(int a, int b) {
+    int sum = a + b;
+    System.out.println("sum: "+sum);
+}
+}
+public class Main{
+public static void main(String args[]){
+Type2 t1=new Type2();
+t1.addition(5,2);
+}
+}
