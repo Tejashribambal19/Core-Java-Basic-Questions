@@ -1,0 +1,46 @@
+// CLASSES AND OBJECTS
+// WAP to create a Student class with name, rollno and marks.Create three objects and display their details.
+
+// Creating Student class
+class Student {
+    // Data Members (Instance Variables)
+    String name;
+    int rollno;
+    int marks;
+    // Method to display student details
+    void details() {
+        System.out.println("Name of Student: " + name);
+        System.out.println("Roll No of Student: " + rollno);
+        System.out.println("Marks of Student: " + marks);
+        System.out.println("----------------------");
+    }
+}
+// Main class
+public class MainStudent {
+public static void main(String args[]) {
+ // Creating first Student object
+        Student s1 = new Student();
+// Assigning values to first object
+        s1.name = "Tejashri";
+        s1.rollno = 25;
+        s1.marks = 80;
+// Calling details method
+        s1.details();
+// Creating second Student object
+        Student s2 = new Student();
+// Assigning values to second object
+        s2.name = "Vaishali";
+        s2.rollno = 5;
+        s2.marks = 75;
+// Calling details method
+        s2.details();
+// Creating third Student object
+        Student s3 = new Student();
+// Assigning values to third object
+        s3.name = "Rahul";
+        s3.rollno = 12;
+        s3.marks = 90;
+// Calling details method
+        s3.details();
+    }
+}
