@@ -1,0 +1,24 @@
+// Methods Type 3: No Arguments and With Return Value
+
+class Type3 {
+
+    // Method definition: No arguments and returns an integer value
+    int square() {
+
+        int n = 5;          // Initialize a number
+        int sq = n * n;     // Calculate square of the number
+
+        return sq;          // Return the calculated square
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Type3 t1 = new Type3();  // Create an object of Type3 class
+
+        int result = t1.square();  // Call method and store returned value
+
+        System.out.println("Square: " + result);  // Display the result
+    }
+}
