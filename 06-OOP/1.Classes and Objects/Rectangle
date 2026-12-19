@@ -1,0 +1,59 @@
+// CLASSES AND OBJECTS
+//Create a class Rectangle with length and breadth. Create two methods: calculateArea() and calculatePerimeter(). Display both results.
+
+// Creating a class named Rectangle
+class Rectangle {
+
+    // Data Members (Instance Variables)
+    double l;   // Stores length of rectangle
+    double b;   // Stores breadth of rectangle
+
+    // Method to display length and breadth
+    void display() {
+        System.out.println("Length is: " + l);
+        System.out.println("Breadth is: " + b);
+    }
+
+    // Method to calculate area of rectangle
+    void calculateArea() {
+        double area = l * b;  // Formula: Length * Breadth
+        System.out.println("Area of Rectangle: " + area);
+    }
+
+    // Method to calculate perimeter of rectangle
+    void calculatePerimeter() {
+        double perimeter = 2 * (l + b);  // Formula: 2 * (Length + Breadth)
+        System.out.println("Perimeter of Rectangle: " + perimeter);
+    }
+}
+
+// Main class – Program execution starts from main()
+public class MainResult {
+
+    public static void main(String args[]) {
+
+        // Creating first object of Rectangle class
+        Rectangle r1 = new Rectangle();
+
+        // Initializing data members of first object
+        r1.l = 10;
+        r1.b = 7;
+
+        // Calling methods using first object
+        r1.display();
+        r1.calculateArea();
+        r1.calculatePerimeter();
+
+        // Creating second object of Rectangle class
+        Rectangle r2 = new Rectangle();
+
+        // Initializing data members of second object
+        r2.l = 2.5;
+        r2.b = 3;
+
+        // Calling methods using second object
+        r2.display();
+        r2.calculateArea();
+        r2.calculatePerimeter();
+    }
+}
