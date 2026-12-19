@@ -1,0 +1,27 @@
+
+// Method Overloading - Different Order of Parameter Types
+// Create a class Student with two overloaded methods named display().
+
+class Student {
+
+    // First method: Accepts int rollno and String name
+    void display(int rollno, String name) {
+        System.out.println("Roll Number: " + rollno + "\nName: " + name);
+    }
+
+    // Second method: Accepts String name and int rollno
+    void display(String name, int rollno) {
+        System.out.println("Name: " + name + "\nRoll No: " + rollno);
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Student s1 = new Student();  // Create Student class object
+
+        s1.display(25, "Tej");       // Calls first display() method
+
+        s1.display("Vaishali", 2);   // Calls second display() method
+    }
+}
