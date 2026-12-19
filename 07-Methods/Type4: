@@ -1,0 +1,24 @@
+
+// Methods Type 4: Arguments and With Return Value
+
+class Type4 {
+
+    // Method definition: Accepts two arguments and returns an integer value
+    int multiply(int a, int b) {
+
+        int result = a * b;  // Multiply two numbers
+
+        return result;       // Return the multiplication result
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Type4 t1 = new Type4();  // Create an object of Type4 class
+
+        int ans = t1.multiply(4, 2);  // Pass arguments and store returned value
+
+        System.out.println("Result is: " + ans);  // Display the result
+    }
+}
