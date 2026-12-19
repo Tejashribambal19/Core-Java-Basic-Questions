@@ -1,0 +1,33 @@
+
+// Method Overloading - Different Number of Parameters
+// Create three methods named addition() with different parameters.
+
+class Addition {
+
+    // Method 1: Accepts two integer arguments
+    void addition(int a, int b) {
+        System.out.println("Sum of two integers: " + (a + b));
+    }
+
+    // Method 2: Accepts three integer arguments
+    void addition(int a, int b, int c) {
+        System.out.println("Sum of three integers: " + (a + b + c));
+    }
+
+    // Method 3: Accepts two double arguments
+    void addition(double a, double b) {
+        double sum = a + b;
+        System.out.println("Sum of two double values: " + sum);
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Addition a1 = new Addition();  // Create object
+
+        a1.addition(5, 8);          // Calls Method 1
+        a1.addition(5, 1, 4);       // Calls Method 2
+        a1.addition(1.2, 1.4);      // Calls Method 3
+    }
+}
