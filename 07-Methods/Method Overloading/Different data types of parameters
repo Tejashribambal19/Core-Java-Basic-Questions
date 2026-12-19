@@ -1,0 +1,30 @@
+
+// Method Overloading - Different Data Types of Parameters
+
+class Calculator {
+
+    // First multiply() method: Accepts two int arguments and returns int
+    int multiply(int a, int b) {
+        int result = a * b;
+        return result;  // Return multiplication
+    }
+
+    // Second multiply() method: Accepts two double arguments and returns double
+    double multiply(double a, double b) {
+        double result = a * b;
+        return result;  // Return multiplication
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Calculator c1 = new Calculator();  // Create object
+
+        int ans1 = c1.multiply(5, 8);  // Calls int multiply()
+        System.out.println("Integer Multiplication: " + ans1);
+
+        double ans2 = c1.multiply(1.2, 1.4);  // Calls double multiply()
+        System.out.println("Double Multiplication: " + ans2);
+    }
+}
