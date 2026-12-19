@@ -1,0 +1,14 @@
+//Methods Type 1: No Arguments and No Return Value
+
+
+class Type1{
+void display() {
+    System.out.println("Hello Java");
+}
+}
+public class Main{
+public static void main(String args[]){
+Type1 d1=new Type1();
+d1.display();
+}
+}
