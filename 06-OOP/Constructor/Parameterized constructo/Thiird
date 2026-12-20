@@ -1,0 +1,58 @@
+
+class Result {
+
+    // Instance variables
+    String studentName;
+    int rollNumber;
+    int subject1;
+    int subject2;
+    int subject3;
+
+    // Parameterized constructor
+    Result(String studentName, int rollNumber,
+           int subject1, int subject2, int subject3) {
+
+        this.studentName = studentName;
+        this.rollNumber = rollNumber;
+        this.subject1 = subject1;
+        this.subject2 = subject2;
+        this.subject3 = subject3;
+    }
+
+    // Method to calculate total marks
+    int calculateTotal() {
+        int total = subject1 + subject2 + subject3;
+        return total;
+    }
+
+    // Method to calculate percentage
+    double calculatePercentage() {
+        double percentage = (calculateTotal() / 300.0) * 100;
+        return percentage;
+    }
+
+    // Method to display result
+    void displayResult() {
+        System.out.println("Student Name: " + studentName);
+        System.out.println("Roll Number: " + rollNumber);
+        System.out.println("Subject 1: " + subject1);
+        System.out.println("Subject 2: " + subject2);
+        System.out.println("Subject 3: " + subject3);
+        System.out.println("Total: " + calculateTotal());
+        System.out.println("Percentage: " + calculatePercentage() + "%");
+        System.out.println("-------------------------");
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // First student
+        Result r1 = new Result("Parimal", 20, 85, 85, 83);
+        r1.displayResult();
+
+        // Second student
+        Result r2 = new Result("Pruthvi", 21, 90, 65, 73);
+        r2.displayResult();
+    }
+}
