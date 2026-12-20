@@ -1,0 +1,29 @@
+//This keyword
+//Design a class Worker which is datafilled with wages and working days and method setData() and display() and payment()[payment method should be called implicitly within display)
+
+class Worker{
+private int wages,wdays;
+
+public void setData(int wages,int wdays){
+this.wages=wages;
+this.wdays=wdays;
+}
+public int payment(){
+return (wages*wdays);
+}
+void display(){
+System.out.println("Wages: "+wages);
+System.out.println("Working Days: "+wdays);
+System.out.println("Payment: "+this.payment());
+}
+}
+public class Main{
+public static void main(String args[]){
+Worker w1=new Worker();
+w1.setData(3500,5);
+w1.display();
+Worker w2=new Worker();
+w2.setData(2560,9);
+w2.display();
+}
+}
