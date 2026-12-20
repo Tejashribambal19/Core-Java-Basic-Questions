@@ -1,0 +1,52 @@
+
+// Object Initialization using a Method
+
+/*
+ * Question:
+ * Create a Student class with the following instance variables:
+ * 1. name
+ * 2. rollno
+ * 3. marks
+ *
+ * Requirements:
+ * 1. Create a setDetails() method to initialize all three variables.
+ * 2. Create a display() method to print student details.
+ * 3. Create two objects of the Student class.
+ * 4. Initialize both objects by calling the setDetails() method.
+ * 5. Display the details of both students.
+ */
+
+class Student {
+    String name;
+    int rollno;
+    int marks;
+
+    // Method to initialize student details
+    void setDetails(String n, int r, int m) {
+        name = n;
+        rollno = r;
+        marks = m;
+    }
+
+    // Method to display student details
+    void display() {
+        System.out.println("Name: " + name);
+        System.out.println("RollNo: " + rollno);
+        System.out.println("Marks: " + marks);
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating and initializing the first Student object
+        Student s1 = new Student();
+        s1.setDetails("Tejashri", 25, 80);
+        s1.display();
+
+        // Creating and initializing the second Student object
+        Student s2 = new Student();
+        s2.setDetails("Vaishali", 28, 40);
+        s2.display();
+    }
+}
