@@ -1,0 +1,33 @@
+//This keyword
+//Design a class Employee which is datafilled with name,salary,experience and method setValue() and display() and bonus()[call bonus method implicitly within setValue,and every employee will get 20% of salary as bonus)
+
+class Employee{
+private String name;
+private double salary;
+private int exp;
+public void setValue(String name,double salary,int exp){
+this.name=name;
+this.salary=salary;
+this.exp=exp;
+bonus();
+}
+public double bonus(){
+return (0.20*salary);
+}
+void display(){
+System.out.println("Name: "+name);
+System.out.println("Salary: "+salary);
+System.out.println("Experience: "+exp);
+System.out.println("Bonus: "+this.bonus());
+}
+}
+public class Main{
+public static void main(String args[]){
+Employee e1=new Employee();
+e1.setValue("Tejashri",85000,5);
+e1.display();
+Employee e2=new Employee();
+e2.setValue("Parimal",25605,9);
+e2.display();
+}
+}
