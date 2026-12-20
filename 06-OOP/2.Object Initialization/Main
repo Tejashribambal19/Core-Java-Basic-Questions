@@ -1,0 +1,51 @@
+
+// Object Initialization
+
+/*
+ * Question:
+ * Create a class Employee with three instance variables:
+ * name, eid, and sal.
+ *
+ * In the main() method:
+ * 1. Create two objects of the Employee class.
+ * 2. Initialize both objects using the dot (.) operator.
+ * 3. Assign different employee details to each object.
+ * 4. Create a details() method to display employee information.
+ * 5. Call the details() method for both objects.
+ */
+
+class Employee {
+    String name;
+    String eid;
+    int sal;
+
+    // Method to display employee details
+    void details() {
+        System.out.println("Name: " + name);
+        System.out.println("Employee Id: " + eid);
+        System.out.println("Salary: " + sal);
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating and initializing the first Employee object
+        Employee e1 = new Employee();
+        e1.name = "Tejashri";
+        e1.eid = "Emp123";
+        e1.sal = 23500;
+
+        // Displaying first employee details
+        e1.details();
+
+        // Creating and initializing the second Employee object
+        Employee e2 = new Employee();
+        e2.name = "Parimal";
+        e2.eid = "Emp567";
+        e2.sal = 80000;
+
+        // Displaying second employee details
+        e2.details();
+    }
+}
