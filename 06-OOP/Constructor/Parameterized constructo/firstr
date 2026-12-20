@@ -1,0 +1,60 @@
+
+// Parameterized Constructor - Movie Information
+
+/*
+ * Q3. Movie Information
+ *
+ * Create a class Movie with:
+ * - movieName
+ * - director
+ * - rating
+ * - releaseYear
+ *
+ * Requirements:
+ * 1. Create a parameterized constructor.
+ * 2. Initialize all variables using the constructor.
+ * 3. Create a method displayMovie().
+ * 4. Create three Movie objects.
+ * 5. Display their details.
+ */
+
+class Movie {
+    String movieName;
+    String director;
+    int rating;
+    int releaseYear;
+
+    // Parameterized constructor
+    Movie(String movieName, String director, int rating, int releaseYear) {
+        this.movieName = movieName;
+        this.director = director;
+        this.rating = rating;
+        this.releaseYear = releaseYear;
+    }
+
+    // Method to display movie details
+    void displayMovie() {
+        System.out.println("Movie Name: " + movieName);
+        System.out.println("Movie Director: " + director);
+        System.out.println("Movie Rating: " + rating);
+        System.out.println("Movie Release Year: " + releaseYear);
+        System.out.println();
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating first Movie object
+        Movie b1 = new Movie("Padmavati", "Sanjay Leela Bhansali", 5, 2022);
+        b1.displayMovie();
+
+        // Creating second Movie object
+        Movie b2 = new Movie("Always", "Rajesh", 2, 2000);
+        b2.displayMovie();
+
+        // Creating third Movie object
+        Movie b3 = new Movie("Dangal", "Nitesh Tiwari", 5, 2016);
+        b3.displayMovie();
+    }
+}
