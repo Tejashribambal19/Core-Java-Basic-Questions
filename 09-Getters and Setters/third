@@ -1,0 +1,55 @@
+//Getters and Setters in Java
+//Bank Account Management System Using Getter and Setter Methods
+/*Create a class BankAccount with:
+- accountHolder (String)
+- accountNumber (long)
+- balance (double)
+Requirements:
+1. Declare all variables as private.
+2. Create getters and setters.
+3. Create an object b1.
+4. Set account details using setters.
+5. Display details using getters.
+6. Add validation in setBalance() so that the balance cannot be negative.*/
+
+class BankAccount{
+private String accHolder;
+private long accNumber;
+private double balance;
+
+public void setAccHolder(String accHolder){
+this.accHolder=accHolder;
+}
+public void setAccNumber(long accNumber){
+this.accNumber=accNumber;
+}
+public void setBalance(double balance){
+if(balance>=0){
+this.balance=balance;
+}
+else {
+    System.out.println("Invalid Balance! Negative balance not allowed.");
+}
+}
+public String getAccHolder(){
+return accHolder;
+}
+public long getAccNumber(){
+return accNumber;
+}
+public double getBalance(){
+return balance;
+}
+}
+public class Main{
+public static void main(String args[]){
+BankAccount b1=new BankAccount();
+b1.setAccHolder("Teju");
+b1.setAccNumber(2301022112l);
+b1.setBalance(50025.16);
+
+System.out.println("Account Holder: "+b1.getAccHolder());
+System.out.println("Account Number: "+b1.getAccNumber());
+System.out.println("Balance: "+b1.getBalance());
+}
+}
