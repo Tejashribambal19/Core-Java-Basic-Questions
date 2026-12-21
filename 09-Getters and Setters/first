@@ -1,0 +1,42 @@
+//Getters and Setters in Java
+//Student Information System Using Getter and Setter Methods
+/*Create a class Student with the following private data members:
+- name (String)
+- age (int)
+Requirements:
+1. Declare both variables as private.
+2. Create setter methods setName() and setAge() to initialize the values.
+3. Create getter methods getName() and getAge() to retrieve the values.
+4. In the Main class, create an object of Student.
+5. Use setter methods to assign the following values:
+   - Name = "Teju"
+   - Age = 20
+6. Use getter methods to display the student's details.*/
+
+class Student{
+private String name;
+private int age;
+
+public void setName(String name){
+this.name=name;
+}
+public void setAge(int age){
+this.age=age;
+}
+public String getName(){
+return name;
+}
+public int getAge(){
+return age;
+}
+}
+public class Main{
+public static void main(String args[]){
+Student s1=new Student();
+s1.setName("Teju");
+s1.setAge(22);
+
+System.out.println("Name: "+s1.getName());
+System.out.println("Age: "+s1.getAge());
+}
+}
