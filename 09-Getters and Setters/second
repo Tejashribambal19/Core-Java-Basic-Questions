@@ -1,0 +1,52 @@
+//Getters and Setters in Java
+//Employee Information System Using Getter and Setter Methods
+/*Create a class Employee with the following private variables:
+- name (String)
+- salary (int)
+- department (String)
+Requirements:
+1. Create setter methods for all three variables.
+2. Create getter methods for all three variables.
+3. Create an object e1.
+4. Set the values:
+   - Name = Teju
+   - Salary = 35000
+   - Department = IT
+5. Display all details using getter methods.*/
+
+class Employee{
+private String name;
+private String dept;
+private int salary;
+
+public void setName(String name){
+this.name=name;
+}
+public void setDept(String dept){
+this.dept=dept;
+}
+public void setSalary(int salary){
+this.salary=salary;
+}
+public String getName(){
+return name;
+}
+public String getDept(){
+return dept;
+}
+public int getSalary(){
+return salary;
+}
+}
+public class Main{
+public static void main(String args[]){
+Employee e1=new Employee();
+e1.setName("Teju");
+e1.setDept("IT");
+e1.setSalary(22500);
+
+System.out.println("Name: "+e1.getName());
+System.out.println("Department: "+e1.getDept());
+System.out.println("Salary: "+e1.getSalary());
+}
+}
