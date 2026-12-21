@@ -1,0 +1,89 @@
+//Scanner Class with Objects in Java
+//Mobile Phone Information System Using Scanner and Objects
+/*Create a class Mobile with the following variables:
+- brand (String)
+- model (String)
+- price (double)
+- ram (int)
+Requirements
+1. Create a setData() method using the this keyword.
+2. Create a display() method to display mobile details.
+3. Create a Scanner object.
+4. Take all four details from the user.
+5. Create two Mobile objects: m1 and m2.
+6. Store the details of both mobiles using setData().
+7. Display the details of both mobiles.*/
+
+
+import java.util.Scanner;
+
+class Mobile {
+    String brand;
+    String model;
+    double price;
+    int ram;
+
+    public void setData(String brand, String model, double price, int ram) {
+        this.brand = brand;
+        this.model = model;
+        this.price = price;
+        this.ram = ram;
+    }
+
+    void display() {
+        System.out.println("Brand: " + brand);
+        System.out.println("Model: " + model);
+        System.out.println("Price: " + price);
+        System.out.println("RAM: " + ram + " GB");
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Scanner sc = new Scanner(System.in);
+
+        // First Mobile Object
+        Mobile m1 = new Mobile();
+
+        System.out.print("Enter Mobile 1 Brand: ");
+        String brand = sc.next();
+
+        System.out.print("Enter Model: ");
+        String model = sc.next();
+
+        System.out.print("Enter Price: ");
+        double price = sc.nextDouble();
+
+        System.out.print("Enter RAM: ");
+        int ram = sc.nextInt();
+
+        m1.setData(brand, model, price, ram);
+
+        // Second Mobile Object
+        Mobile m2 = new Mobile();
+
+        System.out.print("\nEnter Mobile 2 Brand: ");
+        brand = sc.next();
+
+        System.out.print("Enter Model: ");
+        model = sc.next();
+
+        System.out.print("Enter Price: ");
+        price = sc.nextDouble();
+
+        System.out.print("Enter RAM: ");
+        ram = sc.nextInt();
+
+        m2.setData(brand, model, price, ram);
+
+        // Display Details
+        System.out.println("\nMobile 1 Details:");
+        m1.display();
+
+        System.out.println("\nMobile 2 Details:");
+        m2.display();
+
+        sc.close();
+    }
+}
