@@ -1,0 +1,19 @@
+//Bank Balance Withdrawal Using -=
+import java.util.Scanner;
+
+public class BankBalance {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter bank balance: ");
+        double balance = sc.nextDouble();
+
+        System.out.print("Enter withdrawal amount: ");
+        double withdrawal = sc.nextDouble();
+
+        balance -= withdrawal;
+
+        System.out.println("Remaining balance: " + balance);
+    }
+}
