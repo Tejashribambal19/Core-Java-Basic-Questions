@@ -1,0 +1,14 @@
+//Pre-Increment and Post-Increment Expressions
+public class IncrementExpression {
+    public static void main(String[] args) {
+
+        int a = 5;
+
+        int result1 = a++;
+        int result2 = ++a;
+
+        System.out.println("Result 1: " + result1);
+        System.out.println("Result 2: " + result2);
+        System.out.println("Final value of a: " + a);
+    }
+}
