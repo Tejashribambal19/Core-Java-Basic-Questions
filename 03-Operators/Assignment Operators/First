@@ -1,0 +1,16 @@
+//Increase Number by 10 Using +=
+import java.util.Scanner;
+
+public class AdditionAssignment {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a number: ");
+        int num = sc.nextInt();
+
+        num += 10;
+
+        System.out.println("Final number: " + num);
+    }
+}
