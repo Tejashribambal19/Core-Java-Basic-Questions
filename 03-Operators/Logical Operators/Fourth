@@ -1,0 +1,17 @@
+//Check NOT Eligible for Voting
+import java.util.Scanner;
+
+public class NotEligible {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter age: ");
+        int age = sc.nextInt();
+
+        boolean eligible = age >= 18;
+        boolean result = !eligible;
+
+        System.out.println("Not eligible for voting: " + result);
+    }
+}
