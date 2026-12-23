@@ -1,0 +1,19 @@
+//Student Pass Based on Marks and Attendance
+import java.util.Scanner;
+
+public class StudentResult {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter marks: ");
+        int marks = sc.nextInt();
+
+        System.out.print("Enter attendance: ");
+        double attendance = sc.nextDouble();
+
+        boolean passed = marks >= 35 && attendance >= 75;
+
+        System.out.println("Student passed: " + passed);
+    }
+}
