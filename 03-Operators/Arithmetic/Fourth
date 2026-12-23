@@ -1,0 +1,20 @@
+//Sum of Digits of a 3-Digit Number
+import java.util.Scanner;
+
+public class SumOfDigits {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a 3-digit number: ");
+        int num = sc.nextInt();
+
+        int first = num / 100;
+        int second = (num / 10) % 10;
+        int third = num % 10;
+
+        int sum = first + second + third;
+
+        System.out.println("Sum of digits: " + sum);
+    }
+}
