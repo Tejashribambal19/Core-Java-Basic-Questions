@@ -1,0 +1,21 @@
+//Find Youngest Person Between Two People
+import java.util.Scanner;
+
+public class YoungestPerson {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first person's age: ");
+        int age1 = sc.nextInt();
+
+        System.out.print("Enter second person's age: ");
+        int age2 = sc.nextInt();
+
+        String result = (age1 < age2) ? "First person is youngest"
+                : (age2 < age1) ? "Second person is youngest"
+                : "Both are of the same age";
+
+        System.out.println(result);
+    }
+}
