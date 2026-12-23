@@ -1,0 +1,15 @@
+//Difference Between a-- and --a
+public class PrePostDecrement {
+    public static void main(String[] args) {
+
+        int a = 10;
+
+        System.out.println("Post Decrement: " + a--);
+        System.out.println("Value of a: " + a);
+
+        int b = 10;
+
+        System.out.println("Pre Decrement: " + --b);
+        System.out.println("Value of b: " + b);
+    }
+}
