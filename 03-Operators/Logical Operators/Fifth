@@ -1,0 +1,23 @@
+//Username and Password Verification
+import java.util.Scanner;
+
+public class LoginCheck {
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        String correctUsername = "admin";
+        String correctPassword = "java123";
+
+        System.out.print("Enter username: ");
+        String username = sc.nextLine();
+
+        System.out.print("Enter password: ");
+        String password = sc.nextLine();
+
+        boolean result = username.equals(correctUsername)
+                && password.equals(correctPassword);
+
+        System.out.println("Login successful: " + result);
+    }
+}
