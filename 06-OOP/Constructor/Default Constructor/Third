@@ -1,0 +1,61 @@
+//Book Information System Using Default Constructor
+/*Create a class Book with:
+- title (String)
+- author (String)
+- price (double)
+- pages (int)
+Requirements:
+1. Create a default constructor.
+2. Initialize the variables with:
+   - title = "Java Programming"
+   - author = "James Gosling"
+   - price = 450
+   - pages = 500
+3. Create a displayBook() method.
+4. Create three Book objects using the default constructor.
+5. Change the second and third objects' details using the dot operator.
+6. Display all three books' details.*/
+
+
+class Book{
+String title,author;
+double price;
+int pages;
+
+Book(){
+title="Java Programming";
+author="James Gosling";
+price=450;
+pages=500;
+}
+
+void displayBook(){
+System.out.println("Book Information");
+System.out.println("title of Book: "+title);
+System.out.println("Author of Book: "+author);
+System.out.println("Price of Book: "+price);
+System.out.println("Pages of Book: "+pages);
+System.out.println("-----------------------");
+}
+}
+public class Main{
+public static void main(String args[]){
+Book b1=new Book();
+b1.displayBook();
+
+Book b2=new Book();
+b2.title="It ends with us";
+b2.author="Colleen Hoover";
+b2.price=465;
+b2.pages=376;
+b2.displayBook();
+
+Book b3=new Book();
+b3.title="It Starts with us";
+b3.author="Colleen Hoover";
+b3.price=479;
+b3.pages=339;
+b3.displayBook();
+
+}
+}
