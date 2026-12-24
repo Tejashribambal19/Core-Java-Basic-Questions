@@ -1,0 +1,51 @@
+//Student Information Using Default Constructor
+/*Create a class Student with:
+- name
+- rollNo
+- marks
+Requirements:
+1. Create a default constructor that initializes:
+   - name = "Teju"
+   - rollNo = 25
+   - marks = 85
+2. Create a display() method.
+3. Create two Student objects using the default constructor.
+4. Display their details.*/
+
+
+class Student {
+    String name;
+    int rollno;
+    int marks;
+
+    // Default constructor
+    Student() {
+        name = "Teju";
+        rollno = 25;
+        marks = 85;
+    }
+
+    // Display method
+    void display() {
+        System.out.println("Name: " + name);
+        System.out.println("Roll No: " + rollno);
+        System.out.println("Marks: " + marks);
+        System.out.println("----------------");
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Student s1 = new Student();
+        Student s2 = new Student();
+
+        // Change second object's values
+        s2.name = "Raju";
+        s2.rollno = 2;
+        s2.marks = 90;
+
+        s1.display();
+        s2.display();
+    }
+}
