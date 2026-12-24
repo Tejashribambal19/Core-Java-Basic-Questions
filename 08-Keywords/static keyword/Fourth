@@ -1,0 +1,34 @@
+//Temperature Converter Using Static Methods
+/*Create a class Temperature with the following requirements:
+1. Create a static method celsiusToFahrenheit(double celsius) that converts Celsius into Fahrenheit and returns the result.
+2. Create a static method fahrenheitToCelsius(double fahrenheit) that converts Fahrenheit into Celsius and returns the result.
+3. Use these formulas:
+   - Fahrenheit = (Celsius × 9/5) + 32
+   - Celsius = (Fahrenheit − 32) × 5/9
+4. Call both methods directly using the class name Temperature.
+5. Use 37 Celsius and 98.6 Fahrenheit as arguments.
+6. Display both results.*/
+
+class Temperature {
+
+    // Converts Celsius into Fahrenheit
+    static double celsiusToFahrenheit(double celsius) {
+        return (celsius * 9 / 5) + 32;
+    }
+
+    // Converts Fahrenheit into Celsius
+    static double fahrenheitToCelsius(double fahrenheit) {
+        return (fahrenheit - 32) * 5 / 9;
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        System.out.println("Celsius to Fahrenheit: "
+                + Temperature.celsiusToFahrenheit(37));
+
+        System.out.println("Fahrenheit to Celsius: "
+                + Temperature.fahrenheitToCelsius(98.6));
+    }
+}
