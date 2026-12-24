@@ -1,0 +1,47 @@
+//Student Result Calculator Using Command-Line Arguments
+/*Create a class Result with:
+- name (String)
+- rollno (int)
+- subject1 (int)
+- subject2 (int)
+- subject3 (int)
+Requirements:
+1. Accept all five values using command-line arguments.
+2. Convert numeric arguments into integers.
+3. Calculate total marks.
+4. Calculate percentage.
+5. Display student details, total marks and percentage.*/
+
+// Student Result Calculator Using Command-Line Arguments
+
+class Result {
+    public static void main(String args[]) {
+
+        // Accept student name from command-line arguments
+        String name = args[0];
+
+        // Convert roll number from String to int
+        int rollno = Integer.parseInt(args[1]);
+
+        // Convert subject marks from String to int
+        int subject1 = Integer.parseInt(args[2]);
+        int subject2 = Integer.parseInt(args[3]);
+        int subject3 = Integer.parseInt(args[4]);
+
+        // Calculate total marks
+        int totalMarks = subject1 + subject2 + subject3;
+
+        // Calculate percentage
+        double percentage = (totalMarks / 300.0) * 100;
+
+        // Display student details and result
+        System.out.println("Student Details");
+        System.out.println("Name: " + name);
+        System.out.println("Roll No: " + rollno);
+        System.out.println("Subject 1: " + subject1);
+        System.out.println("Subject 2: " + subject2);
+        System.out.println("Subject 3: " + subject3);
+        System.out.println("Total Marks: " + totalMarks);
+        System.out.println("Percentage: " + percentage);
+    }
+}
