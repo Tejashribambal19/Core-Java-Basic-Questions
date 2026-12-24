@@ -1,0 +1,46 @@
+//Calculator Using Static Methods
+/*Create a class Calculator with:
+1. A static method add(int a, int b) that returns the sum.
+2. A static method subtract(int a, int b) that returns the difference.
+3. A static method multiply(int a, int b) that returns the product.
+4. A static method divide(int a, int b) that returns the division result.
+5. Call all four methods directly using the class name Calculator.
+6. Use 20 and 10 as arguments.*/
+
+// Calculator Using Static Methods
+
+class Calculator {
+
+    // Static method for addition
+    static int add(int a, int b) {
+        return a + b;
+    }
+
+    // Static method for subtraction
+    static int subtract(int a, int b) {
+        return a - b;
+    }
+
+    // Static method for multiplication
+    static int multiply(int a, int b) {
+        return a * b;
+    }
+
+    // Static method for division
+    static int divide(int a, int b) {
+        return a / b;
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        System.out.println("Addition: " + Calculator.add(20, 10));
+
+        System.out.println("Subtraction: " + Calculator.subtract(20, 10));
+
+        System.out.println("Multiplication: " + Calculator.multiply(20, 10));
+
+        System.out.println("Division: " + Calculator.divide(20, 10));
+    }
+}
