@@ -1,0 +1,40 @@
+//Employee Salary Calculator Using Command-Line Arguments
+/*Create a class Employee with the following details:
+- name (String)
+- id (int)
+- basicSalary (double)
+Requirements:
+1. Accept all three values using command-line arguments.
+2. Convert the ID into an integer.
+3. Convert the salary into a double.
+4. Calculate a bonus of 10% of basic salary.
+5. Calculate the total salary (basic salary + bonus).
+6. Display employee details, bonus and total salary.*/
+
+class Employee {
+    public static void main(String args[]) {
+
+        // Accept employee name from command-line arguments
+        String name = args[0];
+
+        // Convert employee ID from String to int
+        int id = Integer.parseInt(args[1]);
+
+        // Convert basic salary from String to double
+        double basicSalary = Double.parseDouble(args[2]);
+
+        // Calculate 10% bonus on basic salary
+        double bonus = (basicSalary * 0.10);
+
+        // Calculate total salary
+        double totalSalary = (basicSalary + bonus);
+
+        // Display employee information
+        System.out.println("Employee Information");
+        System.out.println("Name: " + name);
+        System.out.println("Id: " + id);
+        System.out.println("Basic Salary: " + basicSalary);
+        System.out.println("Bonus: " + bonus);
+        System.out.println("Total Salary: " + totalSalary);
+    }
+}
