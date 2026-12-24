@@ -1,0 +1,67 @@
+//Employee Company Information System – Static Variable
+/*Create a class Employee with:
+- name (String)
+- id (int)
+- company (static String)
+Requirements:
+1. Initialize company with "TCS".
+2. Create a method display() to display employee details.
+3. Create three Employee objects with different names and IDs.
+4. Display all employee details.
+5. Change the company name to "Infosys" using the class name.
+6. Display all employee details again.*/
+
+class Employee {
+    String name;
+    int id;
+
+    // Static variable shared by all Employee objects
+    // Initial company name is TCS
+    static String company = "TCS";
+
+    // Method to display employee details
+    void display() {
+        System.out.println("Name: " + name);
+        System.out.println("Id: " + id);
+        System.out.println("Company: " + company);
+        System.out.println("--------------------------");
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating first Employee object and initializing details
+        Employee e1 = new Employee();
+        e1.name = "Teju";
+        e1.id = 101;
+
+        // Creating second Employee object and initializing details
+        Employee e2 = new Employee();
+        e2.name = "Vaishali";
+        e2.id = 102;
+
+        // Creating third Employee object and initializing details
+        Employee e3 = new Employee();
+        e3.name = "Parimal";
+        e3.id = 131;
+
+        // Displaying employee details before changing company name
+        System.out.println("Before Changing Company Name:");
+
+        e1.display();
+        e2.display();
+        e3.display();
+
+        // Changing the static company variable using the class name
+        // This change will be reflected in all Employee objects
+        Employee.company = "Infosys";
+
+        // Displaying employee details after changing company name
+        System.out.println("After Changing Company Name:");
+
+        e1.display();
+        e2.display();
+        e3.display();
+    }
+}
