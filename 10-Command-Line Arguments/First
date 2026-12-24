@@ -1,0 +1,30 @@
+//Student Information Using Command-Line Arguments
+/*Create a class Student with:
+- name (String)
+- rollno (int)
+- marks (int)
+Requirements:
+1. Create a main() method.
+2. Accept the student's name, roll number and marks using command-line arguments.
+3. Convert the numeric arguments into integers.
+4. Display all student details.*/
+
+class Student {
+    public static void main(String args[]) {
+
+        // Accept the student's name from command-line arguments
+        String name = args[0];
+
+        // Convert the roll number from String to int
+        int rollno = Integer.parseInt(args[1]);
+
+        // Convert the marks from String to int
+        int marks = Integer.parseInt(args[2]);
+
+        // Display student information
+        System.out.println("Student Information");
+        System.out.println("Name: " + name);
+        System.out.println("Roll No: " + rollno);
+        System.out.println("Marks: " + marks);
+        }
+        }
