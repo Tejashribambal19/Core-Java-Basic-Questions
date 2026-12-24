@@ -1,0 +1,66 @@
+//Employee Information System Using Constructor Overloading
+/*Create a class Employee with:
+- name (String)
+- id (int)
+- salary (double)
+Requirements:
+1. Create a constructor with no parameters.
+- name = "Teju"
+- id = 101
+- salary = 25000
+2. Create a constructor with two parameters:
+- name
+- id
+- Initialize salary to 0.
+3. Create a constructor with three parameters:
+- name
+- id
+- salary
+4. Create a display() method.
+5. Create three Employee objects, using each constructor once.
+6. Display all three employees' details.*/
+
+
+class Employee{
+String name;
+int id;
+double salary;
+
+Employee(){
+name="Teju";
+id=101;
+salary=25000;
+}
+
+Employee(String name,int id){
+this.name=name;
+this.id=id;
+this.salary=0;
+}
+
+Employee(String name,int id,double salary){
+this.name=name;
+this.id=id;
+this.salary=salary;
+}
+
+public void display(){
+System.out.println("Name: "+name);
+System.out.println("Id: "+id);
+System.out.println("Salary: "+salary);
+System.out.println("----------------------");
+}
+}
+
+public class Main{
+public static void main(String args[]){
+Employee e1=new Employee();
+e1.display();
+
+Employee e2=new Employee("Teju",101);
+e2.display();
+
+Employee e3=new Employee("Teju",101,25000);
+e3.display();
+}
+}
