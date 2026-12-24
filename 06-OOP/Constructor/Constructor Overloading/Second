@@ -1,0 +1,76 @@
+//Book Information System Using Constructor Overloading
+/*Create a class Book with:
+- title (String)
+- author (String)
+- price (double)
+Requirements:
+
+1. Constructor with one parameter:
+- Accept title.
+- Set author = "Unknown".
+- Set price = 0.
+2. Constructor with two parameters:
+- Accept title and author.
+- Set price = 0.
+3. Constructor with three parameters:
+- Accept title, author and price.
+4. Create a displayBook() method.
+5. Create three Book objects using all three constructors.
+6. Display their details.*/
+
+class Book {
+    String title, author;
+    double price;
+
+    // Constructor with one parameter
+    // Initializes title, sets author to "Unknown" and price to 0
+    Book(String title) {
+        this.title = title;
+        this.author = "Unknown";
+        this.price = 0;
+    }
+
+    // Constructor with two parameters
+    // Initializes title and author, sets price to 0
+    Book(String title, String author) {
+        this.title = title;
+        this.author = author;
+        this.price = 0;
+    }
+
+    // Constructor with three parameters
+    // Initializes title, author and price
+    Book(String title, String author, double price) {
+        this.title = title;
+        this.author = author;
+        this.price = price;
+    }
+
+    // Method to display book details
+    void displayBook() {
+        System.out.println("Book Details");
+        System.out.println("Book Title: " + title);
+        System.out.println("Book Author: " + author);
+        System.out.println("Book Price: " + price);
+        System.out.println("-------------------");
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating first object using one-parameter constructor
+        Book b1 = new Book("It Ends With Us");
+
+        // Creating second object using two-parameter constructor
+        Book b2 = new Book("Java Programming", "James Gosling");
+
+        // Creating third object using three-parameter constructor
+        Book b3 = new Book("It Starts With Us", "Colleen Hoover", 459);
+
+        // Displaying details of all three books
+        b1.displayBook();
+        b2.displayBook();
+        b3.displayBook();
+    }
+}
