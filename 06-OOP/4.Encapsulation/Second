@@ -1,0 +1,105 @@
+// Bank Account Management System Using Encapsulation
+
+class BankAccount {
+
+    // Declaring data members as private for data hiding
+    private String accountHolder;
+    private long accountNumber;
+    private double balance;
+
+    // Setter method to initialize account holder name
+    public void setAccountHolder(String accountHolder) {
+        this.accountHolder = accountHolder;
+    }
+
+    // Setter method to initialize account number
+    public void setAccountNumber(long accountNumber) {
+        this.accountNumber = accountNumber;
+    }
+
+    // Setter method to initialize balance with validation
+    // Accepts only non-negative balance values
+    public void setBalance(double balance) {
+        if (balance >= 0) {
+            this.balance = balance;
+        } else {
+            System.out.println("Enter Valid Amount");
+        }
+    }
+
+    // Getter method to access account holder name
+    public String getAccountHolder() {
+        return accountHolder;
+    }
+
+    // Getter method to access account number
+    public long getAccountNumber() {
+        return accountNumber;
+    }
+
+    // Getter method to access account balance
+    public double getBalance() {
+        return balance;
+    }
+
+    // Method to deposit money into the account
+    public void deposit(double amount) {
+        if (amount >= 0) {
+            balance = balance + amount;
+            System.out.println("Amount Deposited Successfully");
+        } else {
+            System.out.println("Invalid Deposited Amount");
+        }
+    }
+
+    // Method to withdraw money from the account
+    // Withdrawal is allowed only if the amount is valid
+    // and sufficient balance is available
+    public void withdraw(double amount) {
+        if (amount >= 0 && amount <= balance) {
+            balance = balance - amount;
+            System.out.println("Amount Withdrawn Successfully");
+        } else {
+            System.out.println("Invalid Balance or Invalid Amount");
+        }
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        // Creating first BankAccount object
+        BankAccount b1 = new BankAccount();
+
+        // Setting first account details using setter methods
+        b1.setAccountHolder("Tejashri");
+        b1.setAccountNumber(230111203455L);
+        b1.setBalance(8900);
+
+        // Performing deposit and withdrawal operations
+        b1.deposit(6522);
+        b1.withdraw(9000000);
+
+        // Displaying first account details using getter methods
+        System.out.println("\nAccount Holder: " + b1.getAccountHolder());
+        System.out.println("Account Number: " + b1.getAccountNumber());
+        System.out.println("Balance: " + b1.getBalance());
+
+        // Creating second BankAccount object
+        BankAccount b2 = new BankAccount();
+
+        // Setting second account details using setter methods
+        b2.setAccountHolder("Parimal");
+        b2.setAccountNumber(23010205534L);
+        b2.setBalance(7000);
+
+        // Performing deposit and withdrawal operations
+        b2.deposit(3000);
+        b2.withdraw(4000);
+
+        // Displaying second account details using getter methods
+        System.out.println("\nAccount Holder: " + b2.getAccountHolder());
+        System.out.println("Account Number: " + b2.getAccountNumber());
+        System.out.println("Balance: " + b2.getBalance());
+    }
+}
