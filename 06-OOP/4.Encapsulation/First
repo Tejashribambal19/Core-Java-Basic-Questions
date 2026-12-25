@@ -1,0 +1,70 @@
+//Student Information System Using Encapsulation
+/*Create a class Student with the following variables:
+- name (String)
+- rollNo (int)
+- marks (int)
+Requirements:
+1. Declare all three variables as private.
+2. Create public setter methods for all three variables.
+3. Create public getter methods for all three variables.
+4. In setMarks(), accept marks only if they are between 0 and 100.
+5. Create a display() method to display student details.
+6. Create two Student objects and display their details.*/
+
+
+class Student {
+    private String name;
+    private int rollNo;
+    private int marks;
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public void setRollNo(int rollNo) {
+        this.rollNo = rollNo;
+    }
+
+    public void setMarks(int marks) {
+        if (marks >= 0 && marks <= 100) {
+            this.marks = marks;
+        } else {
+            System.out.println("Enter Valid Marks");
+        }
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public int getRollNo() {
+        return rollNo;
+    }
+
+    public int getMarks() {
+        return marks;
+    }
+
+    public void display() {
+        System.out.println("Student Name: " + getName());
+        System.out.println("Student RollNo: " + getRollNo());
+        System.out.println("Student Marks: " + getMarks());
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+
+        Student s1 = new Student();
+        s1.setName("tej");
+        s1.setRollNo(21);
+        s1.setMarks(-2);
+        s1.display();
+
+        Student s2 = new Student();
+        s2.setName("pari");
+        s2.setRollNo(1);
+        s2.setMarks(89);
+        s2.display();
+    }
+}
