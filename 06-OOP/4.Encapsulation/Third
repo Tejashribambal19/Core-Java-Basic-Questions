@@ -1,0 +1,93 @@
+//Mobile Recharge System Using Encapsulation
+/*Create a class Mobile with:
+- mobileNumber (long)
+- ownerName (String)
+- balance (double)
+Requirements:
+1. Declare all variables as private.
+2. Create getter and setter methods.
+3. Create a recharge(double amount) method.
+4. Recharge should be allowed only if the amount is greater than zero.
+5. Create a makeCall(double amount) method.
+6. A call should be allowed only if sufficient balance is available.
+7. Display the final balance.*/
+
+
+
+class Mobile {
+    private String ownerName;
+    private long mobileNumber;
+    private double balance;
+
+    // Setters
+    public void setOwnerName(String ownerName) {
+        this.ownerName = ownerName;
+    }
+
+    public void setMobileNumber(long mobileNumber) {
+        this.mobileNumber = mobileNumber;
+    }
+
+    public void setBalance(double balance) {
+        if (balance >= 0) {
+            this.balance = balance;
+        } else {
+            System.out.println("Enter Valid Balance");
+        }
+    }
+
+    // Getters
+    public String getOwnerName() {
+        return ownerName;
+    }
+
+    public long getMobileNumber() {
+        return mobileNumber;
+    }
+
+    public double getBalance() {
+        return balance;
+    }
+
+    // Recharge method
+    public void recharge(double amount) {
+        if (amount > 0) {
+            balance = balance + amount;
+            System.out.println("Recharge Successful");
+        } else {
+            System.out.println("Invalid Recharge Amount");
+        }
+    }
+
+    // Make call method
+    public void makeCall(double amount) {
+        if (amount > 0 && balance >= amount) {
+            balance = balance - amount;
+            System.out.println("Call Successful");
+        } else {
+            System.out.println("Insufficient Balance or Invalid Amount");
+        }
+    }
+
+    // Display method
+    public void display() {
+        System.out.println("\nOwner Name: " + getOwnerName());
+        System.out.println("Mobile Number: " + getMobileNumber());
+        System.out.println("Balance: " + getBalance());
+    }
+}
+
+public class Main {
+    public static void main(String args[]) {
+        Mobile m1 = new Mobile();
+
+        m1.setOwnerName("Tejashri");
+        m1.setMobileNumber(7385913324L);
+        m1.setBalance(900);
+
+        m1.recharge(65);
+        m1.makeCall(92);
+
+        m1.display();
+    }
+}
